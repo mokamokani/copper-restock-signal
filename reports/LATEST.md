@@ -1,6 +1,6 @@
-# Copper procurement signal — 2026-12-04
+# Copper procurement signal — 2026-12-08
 
-> Data as of **2026-12-03** (latest LME cash settlement). Staleness: 1 day(s).  
+> Data as of **2026-12-07** (latest LME cash settlement). Staleness: 1 day(s).  
 > Source: [Westmetall](https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash), publishing LME official settlement data.  
 > Unit: USD per tonne for prices, tonnes for LME stock. Prices are end-of-day, not real-time.
 
@@ -8,23 +8,23 @@
 
 | Metric | Value |
 | --- | --- |
-| LME copper cash settlement | 12276.50 USD/t |
-| LME copper 3-month | 12322.00 USD/t |
-| Cash vs 3-month (basis) | -0.37% |
-| LME stock | 347525 t |
-| 1-session change | -0.16% |
-| 5-session change | +2.60% |
-| MA20 | 12827.35 USD/t |
-| Deviation from MA20 | -4.29% |
-| Price rank in last 60 sessions | 12% |
-| LME stock, 5-session change | +2.84% |
+| LME copper cash settlement | 12075.50 USD/t |
+| LME copper 3-month | 12145.00 USD/t |
+| Cash vs 3-month (basis) | -0.57% |
+| LME stock | 340650 t |
+| 1-session change | -0.26% |
+| 5-session change | -0.83% |
+| MA20 | 12637.20 USD/t |
+| Deviation from MA20 | -4.44% |
+| Price rank in last 60 sessions | 7% |
+| LME stock, 5-session change | -1.60% |
 
 ## Signals
 
 | Signal | Status | What it means |
 | --- | --- | --- |
-| A · Surge → consider locking in | **WATCH** | Price rising fast; buying later may cost more. A risk warning, not a 'cheap price' signal. |
-| B · Dip → consider restocking | **COOLDOWN** | Price back near recent lows relative to its MA and 60-session range. |
+| A · Surge → consider locking in | **CLEAR** | Price rising fast; buying later may cost more. A risk warning, not a 'cheap price' signal. |
+| B · Dip → consider restocking | **TRIGGER** | Price back near recent lows relative to its MA and 60-session range. |
 
 Rules (all thresholds in `config.json`, all example values):
 
@@ -34,29 +34,28 @@ Rules (all thresholds in `config.json`, all example values):
 
 Today's evaluation:
 
-- A: 5d +2.60%, basis -0.37% — momentum or backwardation building, not yet a trigger
-- B: -4.29% vs MA20 and rank 12% of last 60 sessions
+- B: -4.44% vs MA20 and rank 7% of last 60 sessions
 
 ## Backtest on the available history
 
-Window: **2026-01-02 → 2026-12-03**, 235 trading sessions of real published prices.
+Window: **2026-01-02 → 2026-12-07**, 237 trading sessions of real published prices.
 
 Trigger counts below are **raw signals without cooldown**; the live report above applies cooldown.
 
 | Item | Result |
 | --- | --- |
 | A (surge) trigger days | 20 |
-| B (dip) trigger days | 28 |
+| B (dip) trigger days | 30 |
 | Baseline: first session of each month | 12 sessions |
 | Baseline average price | 13357.46 USD/t |
-| Average price on B trigger days | 12503.50 USD/t |
-| Difference (signal − baseline) | -6.39% |
+| Average price on B trigger days | 12476.00 USD/t |
+| Difference (signal − baseline) | -6.60% |
 
 Both strategies are compared on the **same total tonnage split evenly across their buy days**,
 so only the average purchase price differs. Illustrative volume: 5.0 t per order / 20.0 t per month
 — **SYNTHETIC parameters, not real company data.**
 
-Most recent B trigger dates: 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03.
+Most recent B trigger dates: 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-07.
 
 ## Caveats
 
