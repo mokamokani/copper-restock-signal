@@ -1,6 +1,6 @@
-# Copper procurement signal — 2026-12-09
+# Copper procurement signal — 2026-12-10
 
-> Data as of **2026-12-08** (latest LME cash settlement). Staleness: 1 day(s).  
+> Data as of **2026-12-09** (latest LME cash settlement). Staleness: 1 day(s).  
 > Source: [Westmetall](https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash), publishing LME official settlement data.  
 > Unit: USD per tonne for prices, tonnes for LME stock. Prices are end-of-day, not real-time.
 
@@ -8,23 +8,23 @@
 
 | Metric | Value |
 | --- | --- |
-| LME copper cash settlement | 12095.50 USD/t |
-| LME copper 3-month | 12160.00 USD/t |
-| Cash vs 3-month (basis) | -0.53% |
-| LME stock | 338925 t |
-| 1-session change | +0.17% |
-| 5-session change | -1.60% |
-| MA20 | 12542.38 USD/t |
-| Deviation from MA20 | -3.56% |
-| Price rank in last 60 sessions | 8% |
-| LME stock, 5-session change | -3.79% |
+| LME copper cash settlement | 12195.00 USD/t |
+| LME copper 3-month | 12265.00 USD/t |
+| Cash vs 3-month (basis) | -0.57% |
+| LME stock | 336525 t |
+| 1-session change | +0.82% |
+| 5-session change | -0.83% |
+| MA20 | 12458.35 USD/t |
+| Deviation from MA20 | -2.11% |
+| Price rank in last 60 sessions | 15% |
+| LME stock, 5-session change | -4.50% |
 
 ## Signals
 
 | Signal | Status | What it means |
 | --- | --- | --- |
 | A · Surge → consider locking in | **CLEAR** | Price rising fast; buying later may cost more. A risk warning, not a 'cheap price' signal. |
-| B · Dip → consider restocking | **COOLDOWN** | Price back near recent lows relative to its MA and 60-session range. |
+| B · Dip → consider restocking | **WATCH** | Price back near recent lows relative to its MA and 60-session range. |
 
 Rules (all thresholds in `config.json`, all example values):
 
@@ -34,11 +34,11 @@ Rules (all thresholds in `config.json`, all example values):
 
 Today's evaluation:
 
-- B: -3.56% vs MA20 and rank 8% of last 60 sessions
+- B: price softening towards the restock zone
 
 ## Backtest on the available history
 
-Window: **2026-01-02 → 2026-12-08**, 238 trading sessions of real published prices.
+Window: **2026-01-02 → 2026-12-09**, 239 trading sessions of real published prices.
 
 Trigger counts below are **raw signals without cooldown**; the live report above applies cooldown.
 
