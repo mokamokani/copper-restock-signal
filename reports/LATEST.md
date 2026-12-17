@@ -1,6 +1,6 @@
-# Copper procurement signal — 2026-12-16
+# Copper procurement signal — 2026-12-17
 
-> Data as of **2026-12-15** (latest LME cash settlement). Staleness: 1 day(s).  
+> Data as of **2026-12-16** (latest LME cash settlement). Staleness: 1 day(s).  
 > Source: [Westmetall](https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash), publishing LME official settlement data.  
 > Unit: USD per tonne for prices, tonnes for LME stock. Prices are end-of-day, not real-time.
 
@@ -8,16 +8,16 @@
 
 | Metric | Value |
 | --- | --- |
-| LME copper cash settlement | 11510.50 USD/t |
-| LME copper 3-month | 11580.00 USD/t |
-| Cash vs 3-month (basis) | -0.60% |
-| LME stock | 338250 t |
-| 1-session change | -1.59% |
-| 5-session change | -4.84% |
-| MA20 | 12136.40 USD/t |
-| Deviation from MA20 | -5.16% |
-| Price rank in last 60 sessions | 2% |
-| LME stock, 5-session change | -0.20% |
+| LME copper cash settlement | 11637.00 USD/t |
+| LME copper 3-month | 11700.00 USD/t |
+| Cash vs 3-month (basis) | -0.54% |
+| LME stock | 341700 t |
+| 1-session change | +1.10% |
+| 5-session change | -4.58% |
+| MA20 | 12080.75 USD/t |
+| Deviation from MA20 | -3.67% |
+| Price rank in last 60 sessions | 3% |
+| LME stock, 5-session change | +1.54% |
 
 ## Signals
 
@@ -34,28 +34,28 @@ Rules (all thresholds in `config.json`, all example values):
 
 Today's evaluation:
 
-- B: -5.16% vs MA20 and rank 2% of last 60 sessions
+- B: -3.67% vs MA20 and rank 3% of last 60 sessions
 
 ## Backtest on the available history
 
-Window: **2026-01-02 → 2026-12-15**, 243 trading sessions of real published prices.
+Window: **2026-01-02 → 2026-12-16**, 244 trading sessions of real published prices.
 
 Trigger counts below are **raw signals without cooldown**; the live report above applies cooldown.
 
 | Item | Result |
 | --- | --- |
 | A (surge) trigger days | 20 |
-| B (dip) trigger days | 33 |
+| B (dip) trigger days | 34 |
 | Baseline: first session of each month | 12 sessions |
 | Baseline average price | 13357.46 USD/t |
-| Average price on B trigger days | 12411.58 USD/t |
-| Difference (signal − baseline) | -7.08% |
+| Average price on B trigger days | 12388.79 USD/t |
+| Difference (signal − baseline) | -7.25% |
 
 Both strategies are compared on the **same total tonnage split evenly across their buy days**,
 so only the average purchase price differs. Illustrative volume: 5.0 t per order / 20.0 t per month
 — **SYNTHETIC parameters, not real company data.**
 
-Most recent B trigger dates: 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-07, 2026-12-08, 2026-12-14, 2026-12-15.
+Most recent B trigger dates: 2026-11-26, 2026-11-27, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-07, 2026-12-08, 2026-12-14, 2026-12-15, 2026-12-16.
 
 ## Caveats
 
