@@ -1,6 +1,6 @@
-# Copper procurement signal — 2026-12-23
+# Copper procurement signal — 2026-12-24
 
-> Data as of **2026-12-22** (latest LME cash settlement). Staleness: 1 day(s).  
+> Data as of **2026-12-23** (latest LME cash settlement). Staleness: 1 day(s).  
 > Source: [Westmetall](https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash), publishing LME official settlement data.  
 > Unit: USD per tonne for prices, tonnes for LME stock. Prices are end-of-day, not real-time.
 
@@ -8,22 +8,22 @@
 
 | Metric | Value |
 | --- | --- |
-| LME copper cash settlement | 11858.00 USD/t |
-| LME copper 3-month | 11910.00 USD/t |
-| Cash vs 3-month (basis) | -0.44% |
-| LME stock | 349825 t |
-| 1-session change | -0.86% |
-| 5-session change | +3.02% |
-| MA20 | 12009.60 USD/t |
-| Deviation from MA20 | -1.26% |
+| LME copper cash settlement | 11843.00 USD/t |
+| LME copper 3-month | 11911.00 USD/t |
+| Cash vs 3-month (basis) | -0.57% |
+| LME stock | 349800 t |
+| 1-session change | -0.13% |
+| 5-session change | +1.77% |
+| MA20 | 12016.60 USD/t |
+| Deviation from MA20 | -1.44% |
 | Price rank in last 60 sessions | 8% |
-| LME stock, 5-session change | +3.42% |
+| LME stock, 5-session change | +2.37% |
 
 ## Signals
 
 | Signal | Status | What it means |
 | --- | --- | --- |
-| A · Surge → consider locking in | **WATCH** | Price rising fast; buying later may cost more. A risk warning, not a 'cheap price' signal. |
+| A · Surge → consider locking in | **CLEAR** | Price rising fast; buying later may cost more. A risk warning, not a 'cheap price' signal. |
 | B · Dip → consider restocking | **WATCH** | Price back near recent lows relative to its MA and 60-session range. |
 
 Rules (all thresholds in `config.json`, all example values):
@@ -34,12 +34,11 @@ Rules (all thresholds in `config.json`, all example values):
 
 Today's evaluation:
 
-- A: 5d +3.02%, basis -0.44% — momentum or backwardation building, not yet a trigger
 - B: price softening towards the restock zone
 
 ## Backtest on the available history
 
-Window: **2026-01-02 → 2026-12-22**, 248 trading sessions of real published prices.
+Window: **2026-01-02 → 2026-12-23**, 249 trading sessions of real published prices.
 
 Trigger counts below are **raw signals without cooldown**; the live report above applies cooldown.
 
