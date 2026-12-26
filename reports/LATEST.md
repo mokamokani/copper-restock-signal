@@ -1,6 +1,6 @@
-# Copper procurement signal — 2026-12-25
+# Copper procurement signal — 2026-12-26
 
-> Data as of **2026-12-23** (latest LME cash settlement). Staleness: 2 day(s).  
+> Data as of **2026-12-23** (latest LME cash settlement). Staleness: 3 day(s).  
 > Source: [Westmetall](https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash), publishing LME official settlement data.  
 > Unit: USD per tonne for prices, tonnes for LME stock. Prices are end-of-day, not real-time.
 
