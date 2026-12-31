@@ -1,6 +1,6 @@
-# Copper procurement signal — 2026-12-30
+# Copper procurement signal — 2026-12-31
 
-> Data as of **2026-12-29** (latest LME cash settlement). Staleness: 1 day(s).  
+> Data as of **2026-12-30** (latest LME cash settlement). Staleness: 1 day(s).  
 > Source: [Westmetall](https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash), publishing LME official settlement data.  
 > Unit: USD per tonne for prices, tonnes for LME stock. Prices are end-of-day, not real-time.
 
@@ -8,16 +8,16 @@
 
 | Metric | Value |
 | --- | --- |
-| LME copper cash settlement | 11926.00 USD/t |
-| LME copper 3-month | 11995.00 USD/t |
-| Cash vs 3-month (basis) | -0.58% |
-| LME stock | 350750 t |
-| 1-session change | -0.17% |
-| 5-session change | +0.51% |
-| MA20 | 11996.38 USD/t |
-| Deviation from MA20 | -0.59% |
-| Price rank in last 60 sessions | 15% |
-| LME stock, 5-session change | +1.62% |
+| LME copper cash settlement | 11985.00 USD/t |
+| LME copper 3-month | 12016.50 USD/t |
+| Cash vs 3-month (basis) | -0.26% |
+| LME stock | 350525 t |
+| 1-session change | +0.49% |
+| 5-session change | +0.20% |
+| MA20 | 11986.77 USD/t |
+| Deviation from MA20 | -0.01% |
+| Price rank in last 60 sessions | 22% |
+| LME stock, 5-session change | +0.29% |
 
 ## Signals
 
@@ -38,7 +38,7 @@ Today's evaluation:
 
 ## Backtest on the available history
 
-Window: **2026-01-02 → 2026-12-29**, 251 trading sessions of real published prices.
+Window: **2026-01-02 → 2026-12-30**, 252 trading sessions of real published prices.
 
 Trigger counts below are **raw signals without cooldown**; the live report above applies cooldown.
 
